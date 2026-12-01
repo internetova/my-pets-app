@@ -100,7 +100,7 @@
 </head>
 <body>
   <h1>How to use the My Pets app</h1>
-  <p class="meta">A guide to the app's features</p>
+  <p class="meta">App version 1.6.2</p>
 
   <p>My Pets is a handy diary for looking after your animals. The app helps owners
     and animal volunteers keep track of their pets' health, care and important
@@ -114,18 +114,20 @@
       <li><a href="#safety">Your data and action confirmations</a></li>
       <li><a href="#pets">How many pets, and why categories are useful</a></li>
       <li><a href="#tab-pets">The Pets screen</a></li>
+      <li><a href="#tab-finance">The Finances screen</a></li>
       <li><a href="#tab-search">The Search screen</a></li>
       <li><a href="#tab-settings">The Settings screen</a></li>
     </ul>
   </nav>
 
   <h2 id="about">About the app</h2>
-  <p>All data is stored on your phone only. You can always export your data and
+  <p>The app stores pet records, photos and financial transactions on your phone. You can export your data and
     move it to another phone or share it with a friend — they can add it using
     the import function.</p>
 
   <h2 id="start">Getting started</h2>
-  <p>To get started, first create a pet profile.</p>
+  <p>To start a diary for a pet, create a pet profile. You can record general expenses
+    and contributions in <a href="#tab-finance">Finances</a> even before you add a pet.</p>
   <p>Filling in a profile may require some additional data — for example the pet's
     owner or caregiver, or the pet's category. You can add it right while creating
     the profile, or in advance in
@@ -133,7 +135,7 @@
 
   <h2 id="safety">Your data and action confirmations</h2>
   <div class="note">
-    <p>⚠️ All data is stored on your phone only, so please be careful when deleting
+    <p>⚠️ Your records and photos are stored on your phone, so please be careful when deleting
       records or uninstalling the app from your phone. Just in case, back up your data from time to time.</p>
   </div>
   <p>We've taken care to make sure you don't delete your data by accident.</p>
@@ -144,9 +146,9 @@
     deleting smaller amounts of data.</p>
 
   <h3>Deleting a pet</h3>
-  <p>Deleting a pet works in a more elaborate way: together with the profile, every
-    record and every file linked to that pet is deleted in an instant. They cannot
-    be restored if you have no backup.</p>
+  <p>Deleting a pet profile also deletes that pet's logs and files. You can restore them
+    only from a backup. Your financial history keeps the pet's share of each transaction
+    under the label <strong>Deleted pet</strong>.</p>
   <p>That is why deletion takes several steps:</p>
   <ul>
     <li>first the app shows a bottom panel asking whether you really want to delete
@@ -303,6 +305,44 @@
   <p>The owner's or caregiver's own details are edited in
     <strong>Settings → Reference data → Owners</strong>.</p>
 
+  <h2 id="tab-finance">The Finances screen</h2>
+  <p>Tap <strong>Finances</strong> in the bottom bar to track what you spend on your pets
+    and the money you receive for their care. Record a pet food purchase as an expense
+    and money from a caregiver as a contribution.</p>
+
+  <h3>Recording an expense or contribution</h3>
+  <ol>
+    <li>On the <strong>History</strong> tab, tap <strong>−</strong> at the bottom right
+      to add an expense, or tap <strong>+</strong> just above it to add a contribution.</li>
+    <li>Enter the amount, choose a currency and a category, and check the date.
+      You can add a note about what you bought or who sent the contribution.</li>
+    <li>For a general entry, leave <strong>Assign to pets</strong> off. To assign the
+      amount to one or more pets, turn it on and select them. The app splits the amount
+      equally among the selected pets. You can adjust their shares as long as they add up
+      to the full amount.</li>
+    <li>Tap <strong>Save</strong>. Tap the entry in History to view its details, edit it
+      or delete it. Deleting an entry removes the entire transaction, including every
+      pet's share.</li>
+  </ol>
+
+  <h3>Finding entries in History</h3>
+  <p>History opens on the current month with the newest entries first. Tap the period
+    to view last month or choose your own dates. You can search the text of your notes
+    and filter entries by transaction type, currency, category or pet. Select
+    <strong>General</strong> to find entries you haven't assigned to a pet.</p>
+  <p>Suppose you spend 3,000 RUB on food for two cats and split the expense equally.
+    If you filter by one cat, the total includes just that cat's share of 1,500 RUB.
+    Tap the entry to see the full purchase amount and both shares.</p>
+
+  <h3>Analytics</h3>
+  <p>Open the <strong>Analytics</strong> tab. The period, search and filters you selected
+    in History also apply here. The timeline shows how amounts change over time. Switch
+    between a bar chart and a pie chart to see the breakdown by category. The breakdown
+    by pet shows each pet's share.</p>
+  <p>The app calculates totals separately for each currency. If you track contributions,
+    <strong>Difference for period</strong> shows contributions minus expenses for the
+    selected period.</p>
+
   <h2 id="tab-search">The Search screen</h2>
   <p>This screen lets you search across the whole app. To start searching, type at
     least 3 characters in the search field and pick the categories to search in
@@ -354,6 +394,17 @@
   <p><strong>Vets</strong> — add the vets you see here. You'll need this list when
     creating a Vet visit record.</p>
 
+  <h3>Finances</h3>
+  <p><strong>Expense categories</strong> and <strong>Contribution categories</strong>
+    are separate lists. You can add or rename categories in either list. Archive
+    categories you rarely use or no longer need to hide them from the list. They still
+    appear in your transaction history. You can restore an archived category or delete
+    one you've never used.</p>
+  <p><strong>Currencies.</strong> Choose a primary currency for new transactions. If you
+    use several currencies, add them from the catalog to <strong>My currencies</strong>.
+    You can also tap the gear icon on the Finances screen to open the currency settings
+    or either category list.</p>
+
   <h3>Archive</h3>
   <p>Use the archive instead of deleting. For example, if you've rehomed a pet,
     don't delete the pet and its new owner from the database — move them to the
@@ -395,6 +446,17 @@
     report.</p>
   <p><strong>About the app</strong> — here you can see the current version of the
     app and a link to its developer.</p>
+  <p><strong>Data processing.</strong> You can turn each of these settings on or off
+    independently.</p>
+  <ul>
+    <li><strong>Send error reports</strong> helps the developer find and fix problems
+      when the app crashes or something goes wrong.</li>
+    <li><strong>Send usage statistics</strong> helps the developer understand which
+      features people use by recording which screens they open and which buttons they tap.</li>
+  </ul>
+  <p>On iOS, both switches are off until you make your first choice. On Android, both
+    are on by default. You can change either setting at any time. You can use the diary
+    and Finances with both switches off.</p>
 
   <hr>
   <p class="meta">My Pets — a pet care diary.</p>
