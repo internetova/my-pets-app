@@ -8,10 +8,10 @@
     :root {
       color-scheme: light dark;
       --bg: #ffffff;
-      --text: #1d1b20;
-      --muted: #5f5b66;
-      --accent: #6750a4;
-      --divider: #e7e0ec;
+      --text: #282b33;
+      --muted: #6e727c;
+      --accent: #167992;
+      --divider: #eef1f8;
 
       /* Страница открывается в WebView под аппбаром приложения (высота 56px)
          и статусбаром. Верхний отступ = safe-area (статусбар/вырез) + высота
@@ -33,11 +33,11 @@
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #141218;
-        --text: #e6e0e9;
-        --muted: #cac4d0;
-        --accent: #d0bcff;
-        --divider: #36343b;
+        --bg: #1b1e23;
+        --text: #c9cbcf;
+        --muted: #9297a3;
+        --accent: #1aa7c0;
+        --divider: #3d4452;
       }
     }
     /* Явная тема из приложения: страница открывается с параметром
@@ -47,18 +47,18 @@
     :root[data-theme="light"] {
       color-scheme: light;
       --bg: #ffffff;
-      --text: #1d1b20;
-      --muted: #5f5b66;
-      --accent: #6750a4;
-      --divider: #e7e0ec;
+      --text: #282b33;
+      --muted: #6e727c;
+      --accent: #167992;
+      --divider: #eef1f8;
     }
     :root[data-theme="dark"] {
       color-scheme: dark;
-      --bg: #141218;
-      --text: #e6e0e9;
-      --muted: #cac4d0;
-      --accent: #d0bcff;
-      --divider: #36343b;
+      --bg: #1b1e23;
+      --text: #c9cbcf;
+      --muted: #9297a3;
+      --accent: #1aa7c0;
+      --divider: #3d4452;
     }
     * { box-sizing: border-box; }
     body {

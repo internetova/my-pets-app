@@ -8,10 +8,10 @@
     :root {
       color-scheme: light dark;
       --bg: #ffffff;
-      --text: #1d1b20;
-      --muted: #5f5b66;
-      --accent: #6750a4;
-      --divider: #e7e0ec;
+      --text: #282b33;
+      --muted: #6e727c;
+      --accent: #167992;
+      --divider: #eef1f8;
 
       /* The page opens in the app's WebView below the app bar (56px tall) and
          the status bar. Top padding = safe area (status bar / notch) + app bar
@@ -34,11 +34,11 @@
     }
     @media (prefers-color-scheme: dark) {
       :root {
-        --bg: #141218;
-        --text: #e6e0e9;
-        --muted: #cac4d0;
-        --accent: #d0bcff;
-        --divider: #36343b;
+        --bg: #1b1e23;
+        --text: #c9cbcf;
+        --muted: #9297a3;
+        --accent: #1aa7c0;
+        --divider: #3d4452;
       }
     }
     /* Explicit theme from the app: the page is opened with a ?theme=dark|light
@@ -48,18 +48,18 @@
     :root[data-theme="light"] {
       color-scheme: light;
       --bg: #ffffff;
-      --text: #1d1b20;
-      --muted: #5f5b66;
-      --accent: #6750a4;
-      --divider: #e7e0ec;
+      --text: #282b33;
+      --muted: #6e727c;
+      --accent: #167992;
+      --divider: #eef1f8;
     }
     :root[data-theme="dark"] {
       color-scheme: dark;
-      --bg: #141218;
-      --text: #e6e0e9;
-      --muted: #cac4d0;
-      --accent: #d0bcff;
-      --divider: #36343b;
+      --bg: #1b1e23;
+      --text: #c9cbcf;
+      --muted: #9297a3;
+      --accent: #1aa7c0;
+      --divider: #3d4452;
     }
     * { box-sizing: border-box; }
     body {
@@ -110,7 +110,7 @@
     }
     /* Action button: one class for both the email link and the <button>.
        Outlined rather than filled: --accent is light in the dark theme
-       (#d0bcff), and a filled variant would need its own text-colour variable. */
+       (#1aa7c0), and a filled variant would need its own text-colour variable. */
     .btn {
       display: inline-block;
       margin: 4px 8px 4px 0;
